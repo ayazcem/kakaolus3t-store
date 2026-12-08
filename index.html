@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kakaolus3t Store</title>
+<link rel="icon" href="ikonlar/magaza.png">
+<style>
+  :root { --violet: #c9a7ff; --gold: #ffc97a; --text: #f2f5fa; --muted: #8e97a8; }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; background: radial-gradient(ellipse at 70% 40%, #2a1d44 0%, #05060a 60%); color: var(--text);
+         font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; overflow-x: hidden; }
+  canvas { position: fixed; inset: 0; z-index: 0; }
+  main { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; padding: 72px 24px; }
+  .logo { display: flex; align-items: center; gap: 16px; animation: rise .9s cubic-bezier(.2,.9,.2,1) both; }
+  .logo img { width: 72px; height: 72px; filter: drop-shadow(0 0 24px #c9a7ffaa); animation: spin 1.2s cubic-bezier(.2,.9,.2,1) both; }
+  .logo b { font-size: 34px; display: block; }
+  .logo span { font-size: 14px; letter-spacing: .5em; font-weight: 700;
+               background: linear-gradient(90deg, var(--violet), #fff, var(--gold), var(--violet)); background-size: 300% 100%;
+               -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 4s linear infinite; }
+  h1 { font-size: clamp(34px, 6vw, 64px); line-height: 1.05; margin: 56px 0 18px; animation: rise 1s .15s cubic-bezier(.2,.9,.2,1) both; }
+  h1 em { font-style: normal; background: linear-gradient(90deg, var(--violet), var(--gold)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p.lead { color: var(--muted); font-size: 18px; max-width: 620px; line-height: 1.55; animation: rise 1s .3s cubic-bezier(.2,.9,.2,1) both; }
+  .cta { display: inline-flex; align-items: center; gap: 12px; margin-top: 34px; padding: 18px 34px; border-radius: 18px; font-size: 18px; font-weight: 600;
+         color: #0a0c12; text-decoration: none; background: linear-gradient(135deg, #fff, #f2e8ff 45%, var(--violet));
+         box-shadow: 0 0 40px #c9a7ff66; transition: transform .25s cubic-bezier(.2,.9,.2,1), box-shadow .25s; animation: rise 1s .45s both; position: relative; overflow: hidden; }
+  .cta:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 0 70px #c9a7ffaa; }
+  .cta::after { content: ""; position: absolute; top: 0; left: -80px; width: 60px; height: 100%; background: linear-gradient(90deg, transparent, #fff9, transparent);
+                transform: skewX(-20deg); animation: sweep 3s 1.5s infinite; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 12px; animation: rise 1s .55s both; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; margin-top: 70px; }
+  .card { padding: 22px; border-radius: 22px; background: #0e0d16cc; border: 1px solid #ffffff1c; backdrop-filter: blur(6px);
+          transition: transform .3s cubic-bezier(.2,.9,.2,1), border-color .3s; animation: rise 1s both; }
+  .card:hover { transform: translateY(-6px); border-color: var(--c); box-shadow: 0 0 40px color-mix(in srgb, var(--c) 30%, transparent); }
+  .card img { width: 56px; height: 56px; border-radius: 14px; image-rendering: auto; }
+  .card h3 { margin: 14px 0 4px; font-size: 20px; }
+  .card small { color: var(--muted); display: block; line-height: 1.45; }
+  .card .tag { display: inline-block; margin-top: 12px; font-size: 12px; padding: 3px 9px; border-radius: 9px; background: #ffffff12; color: var(--c); }
+  footer { color: #5c6475; font-size: 13px; margin-top: 70px; }
+  @keyframes rise { from { opacity: 0; transform: translateY(30px); } }
+  @keyframes spin { from { transform: rotate(-360deg) scale(.3); opacity: 0; } }
+  @keyframes shimmer { to { background-position: 300% 0; } }
+  @keyframes sweep { 0% { left: -80px; } 40%, 100% { left: 110%; } }
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<main>
+  <div class="logo"><img src="ikonlar/magaza.png" alt=""><div><b>kakaolus3t</b><span>STORE</span></div></div>
+  <h1>Bütün uygulamalarım ve oyunlarım<br><em>tek bir yerde.</em></h1>
+  <p class="lead">FPStrap, DPIStrap, AppPanel ve Reaper Life. Mağazayı bir kere kur; İndir'e bas, kendisi kursun. Yeni sürüm çıkınca mağazada Güncelle düğmesi çıkar.</p>
+  <a class="cta" id="dl" href="#">⬇ kakaolus3t Store'u indir</a>
+  <div class="meta" id="meta">Windows 10/11, 64 bit</div>
+  <div class="grid" id="grid"></div>
+  <footer>yapımcı: kakaolus3t</footer>
+</main>
+<script>
+// Stars that drift and twinkle.
+const c = document.getElementById('sky'), g = c.getContext('2d');
+let stars = [];
+function size() { c.width = innerWidth * devicePixelRatio; c.height = innerHeight * devicePixelRatio;
+  stars = Array.from({ length: 220 }, () => ({ x: Math.random(), y: Math.random(), r: Math.random() ** 3 * 2 + .4, p: Math.random() * 6, s: .5 + Math.random() * 2 })); }
+size(); addEventListener('resize', size);
+let mx = 0, my = 0; addEventListener('mousemove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; });
+(function frame(t) {
+  g.clearRect(0, 0, c.width, c.height);
+  for (const s of stars) {
+    const a = .35 + .65 * Math.sin(t / 1000 * s.s + s.p) ** 2;
+    g.fillStyle = `rgba(244,238,255,${a})`;
+    g.beginPath(); g.arc((s.x - mx * .02 * s.r) * c.width, (s.y - my * .02 * s.r) * c.height, s.r * devicePixelRatio, 0, 7); g.fill();
+  }
+  requestAnimationFrame(frame);
+})(0);
+
+// Download link and the product list come from katalog.json, so the page follows every release.
+fetch('katalog.json?t=' + Date.now()).then(r => r.json()).then(k => {
+  if (k.magaza && k.magaza.url) {
+    document.getElementById('dl').href = k.magaza.url;
+    document.getElementById('meta').textContent = `v${k.magaza.surum} · ${(k.magaza.boyut / 1048576).toFixed(0)} MB · Windows 10/11, 64 bit`;
+  }
+  const grid = document.getElementById('grid');
+  k.urunler.forEach((u, i) => {
+    const d = document.createElement('div');
+    d.className = 'card'; d.style.setProperty('--c', u.renk); d.style.animationDelay = (0.6 + i * 0.1) + 's';
+    d.innerHTML = `<img src="${u.ikon}" alt=""><h3></h3><small></small><span class="tag"></span>`;
+    d.querySelector('h3').textContent = u.ad;
+    d.querySelector('small').textContent = u.slogan;
+    d.querySelector('.tag').textContent = (u.kategori === 'oyun' ? 'Oyun' : 'Uygulama') + ' · v' + u.surum;
+    grid.appendChild(d);
+  });
+});
+</script>
+</body>
+</html>
