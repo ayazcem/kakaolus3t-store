@@ -1,12 +1,13 @@
 {
-    "guncellendi":  "2026-12-08 21:39",
+    "guncellendi":  "2026-12-08 22:28",
     "magaza":  {
-                   "surum":  "1.0.0",
-                   "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/magaza-v1.0.0/kakaolus3tStore-1.0.0.exe",
-                   "boyut":  65302638,
-                   "sha256":  "84e2d921b42ea2dadab488ae8e379a1deb2f7c757d2a68856cd7f3bcdf05bcc1",
+                   "surum":  "1.0.1",
+                   "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/magaza-v1.0.1/kakaolus3tStore-1.0.1.exe",
+                   "boyut":  65307409,
+                   "sha256":  "23a4cc06b9941822af6d9708c4cac9eee7f4d4ff7514908fea165919d97ba1a7",
                    "yenilikler":  [
-                                      "İlk sürüm: FPStrap, DPIStrap, AppPanel ve Reaper Life tek yerde"
+                                      "FPStrap artık Discord\u0027daki şifreyle kuruluyor (#indir ile aynı)",
+                                      "Şifre indirmeden önce kontrol ediliyor, yanlışsa hemen söylüyor"
                                   ]
                },
     "urunler":  [
@@ -24,9 +25,9 @@
                         "ikon":  "ikonlar/fpstrap.png",
                         "renk":  "#A9C7FF",
                         "surum":  "0.19.0",
-                        "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/fpstrap-v0.19.0/FPStrap-0.19.0.exe",
-                        "boyut":  78144202,
-                        "sha256":  "756ee0bb4fc4b0097f1fad04012183bcd563acf1c772292eeae7cf75f33f1c1e",
+                        "url":  "https://github.com/ayazcem/fpstrap/releases/download/v0.19.0/FPStrap-Guncelleme.bin",
+                        "boyut":  78144309,
+                        "sha256":  "196182a7520c2c1646e906c4bc2ec104b7f9af427858e293daeeff38aa5c89f8",
                         "tur":  "inno",
                         "innoId":  "{7E2C9A4D-3B61-4F8E-9D25-6A1C0E7B5F32}",
                         "exe":  "FPStrap.exe",
@@ -36,7 +37,8 @@
                                            "DPI engeli bulununca DPIStrap\u0027i aç butonu çıkıyor"
                                        ],
                         "one_cikan":  true,
-                        "not":  ""
+                        "not":  "Kurarken şifre ister (#indir\u0027deki şifre)",
+                        "sifre":  "fpsu2"
                     },
                     {
                         "id":  "dpistrap",
