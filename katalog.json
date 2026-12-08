@@ -1,112 +1,126 @@
 {
-  "guncellendi": "",
-  "magaza": {
-    "surum": "0.0.0",
-    "url": "",
-    "boyut": 0,
-    "sha256": "",
-    "yenilikler": []
-  },
-  "urunler": [
-    {
-      "id": "fpstrap",
-      "ad": "FPStrap",
-      "kategori": "uygulama",
-      "slogan": "Roblox için FPS artırıcı ve başlatıcı",
-      "aciklama": "Roblox'u daha akıcı oynatır: hazır grafik modları, FPS göstergesi, sinematik mod, 16 imleç, kara delik gökyüzü ve bağlantı doktoru. Roblox'a hiçbir şey enjekte etmez.",
-      "ozellikler": [
-        "PvP, FPS ve Simülatör modları tek tıkla",
-        "Oyun içinde F4-F8 kısayolları ve FPS göstergesi",
-        "Resimler yüklenmiyorsa Bağlantı doktoru onarır"
-      ],
-      "ikon": "ikonlar/fpstrap.png",
-      "renk": "#A9C7FF",
-      "surum": "0.0.0",
-      "url": "",
-      "boyut": 0,
-      "sha256": "",
-      "tur": "inno",
-      "innoId": "{7E2C9A4D-3B61-4F8E-9D25-6A1C0E7B5F32}",
-      "exe": "FPStrap.exe",
-      "klasor": "FPStrap",
-      "yenilikler": [],
-      "one_cikan": true,
-      "not": ""
-    },
-    {
-      "id": "dpistrap",
-      "ad": "DPIStrap",
-      "kategori": "uygulama",
-      "slogan": "Discord, Roblox ve Wattpad'i VPN'siz açar",
-      "aciklama": "Servis sağlayıcının DPI engelini aşar. Kendi motoru var, hangi ayarın senin hattında çalıştığını kendisi bulur; tek tuşla açılır. Şifreli DNS ve GoodbyeDPI ile çakışmama da içinde.",
-      "ozellikler": [
-        "Tek tuş: siteleri yoklar, çalışan motoru kendisi seçer",
-        "13 motor, Superonline için özel olanlar dahil",
-        "Şifreli DNS, VPN yok, internet yavaşlamaz"
-      ],
-      "ikon": "ikonlar/dpistrap.png",
-      "renk": "#8FF5E4",
-      "surum": "0.0.0",
-      "url": "",
-      "boyut": 0,
-      "sha256": "",
-      "tur": "zip",
-      "innoId": "",
-      "exe": "DPIStrap.exe",
-      "klasor": "DPIStrap",
-      "yenilikler": [],
-      "one_cikan": true,
-      "not": "Açılırken yönetici izni ister"
-    },
-    {
-      "id": "apppanel",
-      "ad": "AppPanel",
-      "kategori": "uygulama",
-      "slogan": "Görev Yöneticisi'nin sade hali",
-      "aciklama": "Sadece senin açtığın uygulamaları gösterir, Windows'un kendi işlemlerini gizler. Öne getir, kapat, zorla kapat, yeniden başlat ve öncelik tek yerde.",
-      "ozellikler": [
-        "Windows işlemleri gizli, sadece uygulamalar",
-        "Kapat, zorla kapat, yeniden başlat",
-        "Ctrl+F ile ara, Delete ile kapat"
-      ],
-      "ikon": "ikonlar/apppanel.png",
-      "renk": "#5FD39A",
-      "surum": "0.0.0",
-      "url": "",
-      "boyut": 0,
-      "sha256": "",
-      "tur": "inno",
-      "innoId": "{491B1BE5-23E7-412D-B9A5-25F041217E64}",
-      "exe": "AppPanel.exe",
-      "klasor": "AppPanel",
-      "yenilikler": [],
-      "one_cikan": false,
-      "not": ""
-    },
-    {
-      "id": "reaperlife",
-      "ad": "Reaper Life",
-      "kategori": "oyun",
-      "slogan": "Gökdelenden aşağı, 25 kat, 5 boss",
-      "aciklama": "Diyarından kovulan Azrail bir gökdelenin çatısına düşer. Orakla ve Karanlık Dash ile 25 katı aşağı in, her 5 katta bir boss'u yen, sonra ormana çık. Arkadaşlarınla 4 kişiye kadar online oynanır.",
-      "ozellikler": [
-        "25 kat, 5 boss, sonrasında orman bölümü",
-        "Orak Kasırgası kombosu ve Karanlık Dash",
-        "4 kişiye kadar online"
-      ],
-      "ikon": "ikonlar/reaperlife.png",
-      "renk": "#FF5A70",
-      "surum": "0.0.0",
-      "url": "",
-      "boyut": 0,
-      "sha256": "",
-      "tur": "zip",
-      "innoId": "",
-      "exe": "ReaperLife.exe",
-      "klasor": "Reaper Life",
-      "yenilikler": [],
-      "one_cikan": true,
-      "not": ""
-    }
-  ]
+    "guncellendi":  "2026-12-08 21:33",
+    "magaza":  {
+                   "surum":  "1.0.0",
+                   "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/magaza-v1.0.0/kakaolus3tStore-1.0.0.exe",
+                   "boyut":  65302426,
+                   "sha256":  "1575a005f8f26494ea9aa2ed7b00b8cf0875cb4f06fe653931c55784e8efaf04",
+                   "yenilikler":  [
+                                      "İlk sürüm: FPStrap, DPIStrap, AppPanel ve Reaper Life tek yerde"
+                                  ]
+               },
+    "urunler":  [
+                    {
+                        "id":  "fpstrap",
+                        "ad":  "FPStrap",
+                        "kategori":  "uygulama",
+                        "slogan":  "Roblox için FPS artırıcı ve başlatıcı",
+                        "aciklama":  "Roblox\u0027u daha akıcı oynatır: hazır grafik modları, FPS göstergesi, sinematik mod, 16 imleç, kara delik gökyüzü ve bağlantı doktoru. Roblox\u0027a hiçbir şey enjekte etmez.",
+                        "ozellikler":  [
+                                           "PvP, FPS ve Simülatör modları tek tıkla",
+                                           "Oyun içinde F4-F8 kısayolları ve FPS göstergesi",
+                                           "Resimler yüklenmiyorsa Bağlantı doktoru onarır"
+                                       ],
+                        "ikon":  "ikonlar/fpstrap.png",
+                        "renk":  "#A9C7FF",
+                        "surum":  "0.19.0",
+                        "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/fpstrap-v0.19.0/FPStrap-0.19.0.exe",
+                        "boyut":  78144202,
+                        "sha256":  "756ee0bb4fc4b0097f1fad04012183bcd563acf1c772292eeae7cf75f33f1c1e",
+                        "tur":  "inno",
+                        "innoId":  "{7E2C9A4D-3B61-4F8E-9D25-6A1C0E7B5F32}",
+                        "exe":  "FPStrap.exe",
+                        "klasor":  "FPStrap",
+                        "yenilikler":  [
+                                           "Bağlantı doktoru DPI engelini ayırt ediyor",
+                                           "DPI engeli bulununca DPIStrap\u0027i aç butonu çıkıyor"
+                                       ],
+                        "one_cikan":  true,
+                        "not":  ""
+                    },
+                    {
+                        "id":  "dpistrap",
+                        "ad":  "DPIStrap",
+                        "kategori":  "uygulama",
+                        "slogan":  "Discord, Roblox ve Wattpad\u0027i VPN\u0027siz açar",
+                        "aciklama":  "Servis sağlayıcının DPI engelini aşar. Kendi motoru var, hangi ayarın senin hattında çalıştığını kendisi bulur; tek tuşla açılır. Şifreli DNS ve GoodbyeDPI ile çakışmama da içinde.",
+                        "ozellikler":  [
+                                           "Tek tuş: siteleri yoklar, çalışan motoru kendisi seçer",
+                                           "13 motor, Superonline için özel olanlar dahil",
+                                           "Şifreli DNS, VPN yok, internet yavaşlamaz"
+                                       ],
+                        "ikon":  "ikonlar/dpistrap.png",
+                        "renk":  "#8FF5E4",
+                        "surum":  "0.2.0",
+                        "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/dpistrap-v0.2.0/DPStrap-0.2.0.zip",
+                        "boyut":  76621133,
+                        "sha256":  "fe018b8de5525ef323e9f967ecbc971c6beb1edf5faf6783b8bb5991358559b4",
+                        "tur":  "zip",
+                        "innoId":  "",
+                        "exe":  "DPIStrap.exe",
+                        "klasor":  "DPIStrap",
+                        "yenilikler":  [
+                                           "İki pakete bölünen bağlantı paketini birleştirip gizliyor (Chrome, Discord)",
+                                           "Superonline için yeni motorlar",
+                                           "Tek tuş: siteleri yoklar, çalışan motoru kendisi seçer"
+                                       ],
+                        "one_cikan":  true,
+                        "not":  "Açılırken yönetici izni ister"
+                    },
+                    {
+                        "id":  "apppanel",
+                        "ad":  "AppPanel",
+                        "kategori":  "uygulama",
+                        "slogan":  "Görev Yöneticisi\u0027nin sade hali",
+                        "aciklama":  "Sadece senin açtığın uygulamaları gösterir, Windows\u0027un kendi işlemlerini gizler. Öne getir, kapat, zorla kapat, yeniden başlat ve öncelik tek yerde.",
+                        "ozellikler":  [
+                                           "Windows işlemleri gizli, sadece uygulamalar",
+                                           "Kapat, zorla kapat, yeniden başlat",
+                                           "Ctrl+F ile ara, Delete ile kapat"
+                                       ],
+                        "ikon":  "ikonlar/apppanel.png",
+                        "renk":  "#5FD39A",
+                        "surum":  "0.1.0",
+                        "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/apppanel-v0.1.0/AppPanel-0.1.0.exe",
+                        "boyut":  46324437,
+                        "sha256":  "dcc332947aad04b33efc46cee24ef9ae30f2d509f7a11085eb249650d6970d7c",
+                        "tur":  "inno",
+                        "innoId":  "{491B1BE5-23E7-412D-B9A5-25F041217E64}",
+                        "exe":  "AppPanel.exe",
+                        "klasor":  "AppPanel",
+                        "yenilikler":  [
+                                           "İlk sürüm"
+                                       ],
+                        "one_cikan":  false,
+                        "not":  ""
+                    },
+                    {
+                        "id":  "reaperlife",
+                        "ad":  "Reaper Life",
+                        "kategori":  "oyun",
+                        "slogan":  "Gökdelenden aşağı, 25 kat, 5 boss",
+                        "aciklama":  "Diyarından kovulan Azrail bir gökdelenin çatısına düşer. Orakla ve Karanlık Dash ile 25 katı aşağı in, her 5 katta bir boss\u0027u yen, sonra ormana çık. Arkadaşlarınla 4 kişiye kadar online oynanır.",
+                        "ozellikler":  [
+                                           "25 kat, 5 boss, sonrasında orman bölümü",
+                                           "Orak Kasırgası kombosu ve Karanlık Dash",
+                                           "4 kişiye kadar online"
+                                       ],
+                        "ikon":  "ikonlar/reaperlife.png",
+                        "renk":  "#FF5A70",
+                        "surum":  "1.0.0",
+                        "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/reaperlife-v1.0.0/ReaperLife-1.0.0.zip",
+                        "boyut":  86379964,
+                        "sha256":  "853c983e7aa5aeb23528b6be7ab06d0daf5af70e59f76757322e719172afd8b5",
+                        "tur":  "zip",
+                        "innoId":  "",
+                        "exe":  "ReaperLife.exe",
+                        "klasor":  "Reaper Life",
+                        "yenilikler":  [
+                                           "25 kat, 5 boss, orman bölümü",
+                                           "4 kişiye kadar online"
+                                       ],
+                        "one_cikan":  true,
+                        "not":  ""
+                    }
+                ]
 }
