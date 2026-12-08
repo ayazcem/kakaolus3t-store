@@ -1,10 +1,10 @@
 {
-    "guncellendi":  "2026-12-08 21:33",
+    "guncellendi":  "2026-12-08 21:39",
     "magaza":  {
                    "surum":  "1.0.0",
                    "url":  "https://github.com/ayazcem/kakaolus3t-store/releases/download/magaza-v1.0.0/kakaolus3tStore-1.0.0.exe",
-                   "boyut":  65302426,
-                   "sha256":  "1575a005f8f26494ea9aa2ed7b00b8cf0875cb4f06fe653931c55784e8efaf04",
+                   "boyut":  65302638,
+                   "sha256":  "84e2d921b42ea2dadab488ae8e379a1deb2f7c757d2a68856cd7f3bcdf05bcc1",
                    "yenilikler":  [
                                       "İlk sürüm: FPStrap, DPIStrap, AppPanel ve Reaper Life tek yerde"
                                   ]
